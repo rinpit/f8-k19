@@ -235,7 +235,7 @@ https://youtube.com -> duong dan tuyet doi
 duong dan tuong doi
     ../about/index.html
     ../product/index.html
-
+    images/photo.jpg
 
 root folder ~ /
 
