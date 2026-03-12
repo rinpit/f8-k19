@@ -5,3 +5,15 @@ h1 {
 h2 {
     color: orange;
 }
+
+a[href="https://youtube.com"] {
+    color: red;
+}
+
+ul>li+li {
+    color: aqua;
+}
+
+input:checked+label {
+    color: red;
+}
