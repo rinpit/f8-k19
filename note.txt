@@ -365,8 +365,26 @@ border-box
     ....
 
 
+text-align: can giua content cua the do
 
 
+box model
+    moi the html deu co 4 thang phan sau
+
+
+     ┌─────────────────────┐
+     │margin               │
+     │ ┌────────────────┐  │
+     │ │border          │  │
+     │ │ ┌────────────┐ │  │
+     │ │ │padding     │ │  │
+     │ │ │ ┌────────┐ │ │  │
+     │ │ │ │content │ │ │  │
+     │ │ │ └────────┘ │ │  │
+     │ │ │            │ │  │
+     │ │ └────────────┘ │  │
+     │ └────────────────┘  │
+     └─────────────────────┘
 
 
 
