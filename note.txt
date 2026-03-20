@@ -334,7 +334,7 @@ CSS Unit
     rem -> phụ thuộc vào html thẻ root có font-size:    
             Công thức: 1rem = font-sz của HTML
             Nếu font size của html đag là tuyệt đối thì 1rem = đơn vị tuyệt đối
-            Nếu font size của html đag là tuyệt đối thì 1rem = đơn vị tương đối x đơn vị trình duyệt (theo cỡ chữ) 
+            Nếu font size của html đag là tương đối thì 1rem = đơn vị tương đối x đơn vị trình duyệt (theo cỡ chữ) 
 
     em -> phụ thuộc vào phần tử cha có font sz tuyệt đối hoặc tương đối đều được
     vw -> view-port --> Chiều ngang của khung hình
