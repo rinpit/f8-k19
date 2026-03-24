@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C2</title>
+    <style>
+        body,
+        html {
+            margin: 0;
+            height: 100%;
+        }
+
+        .layout {
+            height: 100vh;
+            /* Loại bỏ khoảng trắng dư thừa giữa các inline-block */
+            font-size: 0;
+        }
+
+        .control-panel,
+        .preview-area {
+            display: inline-block;
+            vertical-align: top;
+            /* Căn lề trên để nội dung không bị lệch */
+            height: 100%;
+            font-size: 16px;
+            /* Reset lại font-size cho nội dung bên trong */
+        }
+
+        .control-panel {
+            width: 33.33%;
+            /* Chiếm 1/3 */
+            background-color: #628f3d;
+        }
+
+        .preview-area {
+            width: 66.67%;
+            /* Chiếm 2/3 */
+            background-color: #682323;
+        }
+
+        span {
+            padding: 20px;
+            background: yellow;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="layout">
+        <div class="control-panel">
+            <p class="control-title"></p>
+            <ol>
+                <li></li>
+                <li></li>
+            </ol>
+        </div>
+        <div class="preview-area">
+            <p class="preview-title"></p>
+            <div class="profile-card">
+
+            </div>
+        </div>
+    </div>
+
+
+    <span>abc</span>
+</body>
+
+</html>
