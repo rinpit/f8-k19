@@ -1,0 +1,12 @@
+.container>p+p {
+    color: red;
+}
+
+
+h1+p {
+    color: green;
+}
+
+div>p {
+    color: blue;
+}

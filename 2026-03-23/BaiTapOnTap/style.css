@@ -1,0 +1,100 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* OVERLAY */
+.layout {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+/* POPUP CĂN GIỮA */
+.popup {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 400px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+}
+
+/* HEADER */
+.header-popup {
+    position: relative;
+    padding: 16px 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.header-name p {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* NÚT X */
+.header-button button {
+    position: absolute;
+    top: 50%;
+    right: 16px;
+    transform: translateY(-50%);
+
+    background: transparent;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* CONTENT */
+.content-popup {
+    padding: 20px;
+    font-size: 14px;
+    color: #333;
+    line-height: 1.5;
+}
+
+/* FOOTER */
+.footer-popup {
+    position: relative;
+    height: 60px;
+    border-top: 1px solid #eee;
+}
+
+/* STYLE CHUNG BUTTON */
+.footer-popup button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    padding: 8px 16px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* CANCEL - TRÁI */
+.button-cancel {
+    left: 20px;
+    background: #f0f0f0;
+}
+
+/* OK - PHẢI */
+.button-ok {
+    right: 20px;
+    background: #007bff;
+    color: #fff;
+}
+
+/* HOVER */
+.footer-popup button:hover,
+.header-button button:hover {
+    opacity: 0.85;
+}

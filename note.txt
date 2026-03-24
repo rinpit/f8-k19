@@ -235,7 +235,7 @@ https://youtube.com -> duong dan tuyet doi
 duong dan tuong doi
     ../about/index.html
     ../product/index.html
-
+    images/photo.jpg
 
 root folder ~ /
 
@@ -278,7 +278,7 @@ HTTP
     ...
 
 ----------------------------
-Buoi 6: 2026-03-02
+Buoi 6: 2026-03-09
 
 (*) cai nao cang cu the-chi tiet -> do uu tien cang cao
 
@@ -320,7 +320,37 @@ ul > li {
 }
 
 ----------------------------
-Buoi 8: 2026-03-14
+Buoi 8: 2026-03-16
+CSS Unit
+
+- Đơn vị tuyệt đối  absolute(fix cứng)
+    px -> Tuyệt đối 
+    mm
+    in
+
+- Đơn vị tương đối  relative(không fix cứng)
+    % -> phụ thuộc vào đơn vị có thuộc tính là tuyệt đối (phần tử cha): vd thẻ html
+
+    rem -> phụ thuộc vào html thẻ root có font-size:    
+            Công thức: 1rem = font-sz của HTML
+            Nếu font size của html đag là tuyệt đối thì 1rem = đơn vị tuyệt đối
+            Nếu font size của html đag là tương đối thì 1rem = đơn vị tương đối x đơn vị trình duyệt (theo cỡ chữ) 
+
+    em -> phụ thuộc vào phần tử cha có font sz tuyệt đối hoặc tương đối đều được
+    vw -> view-port --> Chiều ngang của khung hình
+            1 vw = 1% chiều rộng của khung hình
+    vh -> view-hight --> Chiều cao của khung hình
+            1 vh = 1% chiều cao của khung hình 
+
+
+Tổng kết:
+- Đơn vị tuyệt đối: px
+    Nếu như 
+
+
+Build In ->>CSS có sẵn
+    hàm tính toán
+    vd: calc(100vh - 30px)
 text:
     color
     font-size

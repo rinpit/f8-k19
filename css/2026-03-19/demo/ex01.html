@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    p {
+        display: none;
+    }
+
+    #btn:checked~p {
+        display: block;
+    }
+
+    .hide-btn {
+        display: none;
+    }
+
+    #btn:checked+button .hide-btn {
+        display: block;
+    }
+
+    #btn:checked+button .show-btn {
+        display: none;
+    }
+
+    /* ====== THÊM MỚI ====== */
+    .overlay {
+        position: fixed;
+        inset: 0;
+        display: none;
+        background: transparent;
+    }
+
+    #btn:checked~.overlay {
+        display: block;
+    }
+</style>
+
+<body>
+    <input type="checkbox" id="btn" hidden>
+    <button>
+        <label for="btn" class="show-btn">Show msg</label>
+        <label for="btn" class="hide-btn">An msg</label>
+    </button>
+    <p>MSG ĐÃ ĐƯỢC HIỆN</p>
+
+    <!-- ====== THÊM MỚI ====== -->
+    <label for="btn" class="overlay"></label>
+</body>
+
+</html>

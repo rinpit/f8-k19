@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C1</title>
+    <style>
+        .profile-card {
+            width: 100px;
+            height: 200px;
+            background-color: aqua;
+        }
+
+        /* Khi chọn Light */
+        #bg-light:checked~.preview-area .profile-card {
+            background: #fff9c4;
+        }
+
+
+        #bg-light:checked~.control-panel label[for="bg-light"],
+        #bg-gray:checked~.control-panel label[for="bg-gray"],
+        #bg-blue:checked~.control-panel label[for="bg-blue"] {
+            background: black;
+            color: white;
+            font-weight: bold;
+        }
+
+        /* khi chọn Gray */
+        #bg-gray:checked~.preview-area .profile-card {
+            background-color: gray;
+        }
+
+        /* khi chọn Blue */
+        #bg-blue:checked~.preview-area .profile-card {
+            background-color: blue;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="layout">
+        <input type="radio" name="bg" id="bg-light" hidden>
+        <input type="radio" name="bg" id="bg-gray" hidden>
+        <input type="radio" name="bg" id="bg-blue" hidden>
+
+        <div class="control-panel">
+            <p>Tuỳ chỉnh hồ sơ</p>
+
+            <div>
+                <p>1. Màu nền hồ sơ</p>
+                <button><label for="bg-light">Light</label></button>
+                <button><label for="bg-gray">Gray</label></button>
+                <button><label for="bg-blue">Blue</label></button>
+            </div>
+        </div>
+
+        <div class="preview-area">
+            <p>Preview hồ sơ cá nhân</p>
+
+            <div class="profile-card">
+
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
