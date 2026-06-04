@@ -82,13 +82,32 @@
       "status": "Active"
     },
     {
-      "id": "CUST-010",
-      "companyName": "Thiết bị Y tế Hoà Bình",
-      "email": "info@ytehoabinh.com",
-      "phone": "0246667778",
-      "address": "Đống Đa, Hà Nội",
-      "taxId": "0108899001",
-      "status": "Active"
+      "companyName": "Cty MunArt",
+      "email": "pthinh9648@gmail.com",
+      "phone": "1412334",
+      "taxId": "121244",
+      "address": "Đà Nẵng",
+      "status": "Active",
+      "id": "5_Icti8Kbv4"
+    },
+    {
+      "companyName": "Cty MunArt",
+      "email": "pthinh9648@gmail.com",
+      "phone": "1412334",
+      "taxId": "121244",
+      "address": "Đà Nẵng1",
+      "status": "Active",
+      "id": "vrcr0rMqXAs"
+    },
+    {
+      "companyName": "Cty MunArt",
+      "email": "pthinh9648@gmail.com",
+      "phone": "1412334",
+      "taxId": "121244",
+      "address": "Đà Nẵng1",
+      "status": "Active",
+      "id": "G7WZvFfxjbc"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
