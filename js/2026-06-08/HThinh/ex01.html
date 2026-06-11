@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // localStorage.setItem('name', 'test');
+        // localStorage.setItem('age', '10');
+        // localStorage.removeItem('name')
+        // localStorage.clear();
+        
+        // sessionStorage.setItem('name', 'test');
+        document.cookie = "username=John Doe"
+        document.cookie = "age=30"
+        // document.cookie = "address=Ha Noi; expires=Mon, 08 Jun 2026 12:26:00 UTC"
+        document.cookie = "address=Ha Noi"
+        const cookie = {};
+        for(c of document.cookie.split(';')) {
+            // console.log(c)
+            const [key, value] = c.split('=')
+            cookie[key.trim()] = value.trim()
+        }
+        console.log(cookie)
+
+    </script>
+</body>
+</html>
