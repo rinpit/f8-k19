@@ -7,6 +7,9 @@ const images = [
 ]
 
 const app = document.querySelector("#app")
+console.log(app)
+console.dir(app)
+console.log(app.outerHTML)
 const gallery = document.createElement("div")
 
 
@@ -26,6 +29,8 @@ const gallery = document.createElement("div")
 
 gallery.style.display = "flex"
 gallery.style.gap = "10px"
+
+
 
 images.forEach(src => {
     const img = document.createElement("img")
