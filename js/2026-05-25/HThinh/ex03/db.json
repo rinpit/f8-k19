@@ -1,0 +1,52 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "a title",
+      "views": 100
+    },
+    {
+      "id": "2",
+      "title": "another title",
+      "views": 200
+    },
+    {
+      "id": "cH0hEIXYmZ8",
+      "title": "4th title",
+      "views": 10
+    },
+    {
+      "title": "5th title",
+      "views": 51,
+      "id": "GswLmZvbnjQ"
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "text": "a comment about post 1",
+      "postId": "1"
+    },
+    {
+      "id": "2",
+      "text": "another comment about post 1",
+      "postId": "1"
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  },
+  "customers": [
+    {
+      "id": "asw12",
+      "name": "Hung Thinh",
+      "age": 21
+    },
+    {
+      "name": "Hung ANH",
+      "age": 22,
+      "id": "oC5x37WdK90"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

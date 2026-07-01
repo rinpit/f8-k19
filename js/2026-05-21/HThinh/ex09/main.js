@@ -7,9 +7,9 @@ const images = [
 ]
 
 const app = document.querySelector("#app")
-console.log(app)
-console.dir(app)
-console.log(app.outerHTML)
+// console.log(app)
+// console.dir(app)
+// console.log(app.outerHTML)
 const gallery = document.createElement("div")
 
 
