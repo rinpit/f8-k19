@@ -11,26 +11,36 @@
       "id": 2
     },
     {
-      "title": "HTML CSS",
-      "author": "SON DANG",
+      "title": "HTMLCSS",
+      "author": "THINHPH",
       "id": 3
     },
     {
-      "title": "dassd",
-      "author": "as",
+      "title": "React",
+      "author": "NguyenA",
       "id": 4
+    },
+    {
+      "title": "TypeScript",
+      "author": "BangTX",
+      "id": 5
     }
   ],
   "comments": [
     {
-      "id": 1,
-      "body": "some comment",
-      "postId": 1
+      "body": "Thinh",
+      "postId": "New Post",
+      "id": 4
     },
     {
-      "id": 2,
-      "body": "some comment2",
-      "postId": 1
+      "body": "binh luận react post",
+      "postId": "4",
+      "id": 5
+    },
+    {
+      "body": "bài viết quá hay",
+      "postId": "5",
+      "id": 6
     }
   ],
   "profile": {

@@ -1,4 +1,6 @@
-
+/**
+ * Đây là bài nền cho cho GET POST
+ */
 const getPost = async () => {
     try {
         const response = await fetch("http://localhost:3000/posts", {
@@ -55,7 +57,7 @@ addPostButton.addEventListener("click", async () => {
         const newPost = await createPost({ title: postTitle, author: postAuthor });
         // 👈 Nếu tạo thành công (newPost khác null), lập tức chèn vào giao diện
         if (newPost) {
-            appendItemToDom(newPost); // 👈 Thêm bài viết mới vào DOM ngay lập tức
+            appendPostToDom(newPost); // 👈 Thêm bài viết mới vào DOM ngay lập tức
         }
 
         postTitleInput.value = "";
@@ -68,12 +70,12 @@ addPostButton.addEventListener("click", async () => {
 
 
 const postList = document.querySelector(".post-list");
-const postListItem = document.querySelector(".post-list-item");
 
 
-const appendItemToDom = (post) => {
+
+const appendPostToDom = (post) => {
     const postListItem = document.createElement("div");
-    postListItem.classList = "post-list-item";
+    postListItem.classList = "list-item";
 
 
 
@@ -81,9 +83,9 @@ const appendItemToDom = (post) => {
     const authorE = document.createElement("p");
     const idE = document.createElement("i")
 
-    titleE.textContent = post.title;
-    authorE.textContent = post.author;
-    idE.textContent = post.id;
+    titleE.textContent = `Title: ${post.title}`;
+    authorE.textContent = `Author: ${post.author}`;
+    idE.textContent = `ID: ${post.id}`;
 
     postListItem.appendChild(idE);
     postListItem.appendChild(titleE);
@@ -97,7 +99,7 @@ const renderPosts = async () => {
         const posts = await getPost();
         postList.innerHTML = ""; // 👈 Thêm dòng này để xóa danh sách cũ trước khi render lại
         posts.forEach(post => {
-            appendItemToDom(post);
+            appendPostToDom(post);
         });
     } catch (error) {
         console.error("Lỗi khi render bài viết:", error);
@@ -106,4 +108,4 @@ const renderPosts = async () => {
 
 renderPosts();
 
-export { appendItemToDom };
+export { appendPostToDom };
