@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>LOGIN</h1>
+    <div>
+        <input type="text" name="username" placeholder="username" value="emilys">
+        <input type="password" name="password" placeholder="password" value="emilyspass">
+        <button>Login</button>
+    </div>
+
+    <script>
+        const postReq = async (username, password) => {
+            try {
+                const res = await fetch("https://dummyjson.com/auth/login", {
+                    method: "POST",
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        username: username,
+                        password: password,
+                        expiresInMins: 30, // optional, defaults to 60
+                    }),
+                })
+                // Gợi ý cải tiến hàm postReq:
+                if (!res.ok) {
+                    const errorData = await res.json();
+                    throw new Error(errorData.message || "Đăng nhập thất bại");
+                }
+                const data = await res.json();
+                console.log(data)
+                return data
+            } catch (error) {
+                alert("Login failed")
+            }
+        }
+        const onLogin = async () => {
+            let username = document.querySelector("input[name=username]").value
+            let password = document.querySelector("input[name=password]").value
+
+            // để tránh html injection thì ta khắc phục như sau:
+            username.replaceAll("<", "&lt;").replaceAll(">", "&gt;")
+            password.replaceAll('<', '&lt;').replaceAll('>', '&gt;')
+
+
+            // console.log(username, password)
+            const response = await postReq(username, password)
+            const { accessToken, refreshToken } = response
+
+            localStorage.setItem("accessToken", accessToken)
+            localStorage.setItem("refreshToken", refreshToken)
+
+        }
+        const loginBtn = document.querySelector("button")
+        loginBtn.addEventListener("click", onLogin)
+
+        // const div = document.querySelector("div")
+        // div.addEventListener("keydown", (e) => {
+        //     if (e.key === "Enter") onLogin()
+        // })
+    </script>
+
+</body>
+
+</html>
+<!-- 
+JWT dung de: 
+- Xac thuc giua FE va BE
+- Thao tac voi server
+
+
+-->

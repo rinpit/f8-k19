@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>Local Storage</h2>
+    <h2>Session Storage</h2>
+    <h2>Cookies</h2>
+</body>
+<script>
+    localStorage.setItem("name", "test")
+    sessionStorage.setItem("age", "10")
+    localStorage.removeItem("age")
+
+
+    document.cookie = "name=John";
+    document.cookie = "age=30";
+
+    // const cookie = document.cookie
+    // console.log(cookie.split(";"));
+
+    const cookie = {}
+    for (c of document.cookie.split(";")) {
+        const [key, value] = c.split("=")
+        console.log(key.trim(), value)
+        cookie[key.trim()] = value
+    }
+    console.log(cookie)
+
+</script>
+
+</html>
